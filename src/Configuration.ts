@@ -155,7 +155,7 @@ const configurations: Configuration[] = [
     grafanaSmtpSecretName: '/ses/smtp-credentials/mule-infra-dev',
     mqHostInstanceType: 'mq.t3.micro',
     containerImages: {
-      muleImageHash: 'd80489b48bacaeab6857bba2b2c920c80d896777',
+      muleImageHash: 'ccef1801d8f0186598920c48fca11896b4f6174a',
       grafanaImage: 'grafana/grafana:13.3.0',
       lokiImage: 'grafana/loki:3.7.9',
       alloyImage: 'grafana/alloy:v1.21.3',
