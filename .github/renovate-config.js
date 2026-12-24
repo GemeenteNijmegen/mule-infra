@@ -1,7 +1,5 @@
 module.exports = {
   platform: 'github',
-  // Only log what would change; no branches, PRs or issues are created
-  dryRun: 'full',
   onboarding: false,
   requireConfig: 'optional',
   baseBranchPatterns: ['development'],
@@ -14,10 +12,14 @@ module.exports = {
   ],
   customManagers: [
     {
-      // Container image pins per branch, e.g. grafanaImage: 'grafana/grafana:13.3.0'
+      // Only the development pins; acceptance and main are promoted by hand
       customType: 'regex',
       managerFilePatterns: ['/^src/Configuration\\.ts$/'],
-      matchStrings: ["Image: '(?<depName>[^':]+):(?<currentValue>[^']+)'"],
+      matchStringsStrategy: 'recursive',
+      matchStrings: [
+        "branchName: 'development',[\\s\\S]*?containerImages: \\{[^}]*\\}",
+        "Image: '(?<depName>[^':]+):(?<currentValue>[^']+)'",
+      ],
       datasourceTemplate: 'docker',
     },
   ],
