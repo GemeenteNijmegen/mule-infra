@@ -218,7 +218,7 @@ export class MuleRuntimeStack extends Stack {
 
     const karelstadHosts: Record<string, string> = {
       // Acceptance / Test Servers
-      'nijm-cko-t-001': '10.8.109.132',
+      'nijm-cko-t-001': '10.51.0.155',
       'oosterstreek': '10.8.109.38',
       'ouwerkerk': '10.8.107.96',
       'opperdellen': '10.8.109.98',
