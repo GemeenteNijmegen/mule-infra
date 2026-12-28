@@ -159,7 +159,7 @@ const configurations: Configuration[] = [
       grafanaImage: 'grafana/grafana:13.3.0',
       lokiImage: 'grafana/loki:3.7.9',
       alloyImage: 'grafana/alloy:v1.21.3',
-      nginxImage: 'nginx/nginx-unprivileged:1.31.9-alpine',
+      nginxImage: 'nginx/nginx-unprivileged:1.31.11-alpine',
       trivyImage: 'aquasec/trivy:0.76.2',
     },
     cnames: {
