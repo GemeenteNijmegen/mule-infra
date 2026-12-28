@@ -157,7 +157,7 @@ const configurations: Configuration[] = [
     containerImages: {
       muleImageHash: 'd80489b48bacaeab6857bba2b2c920c80d896777',
       grafanaImage: 'grafana/grafana:13.3.0',
-      lokiImage: 'grafana/loki:3.7.9',
+      lokiImage: 'grafana/loki:3.7.11',
       alloyImage: 'grafana/alloy:v1.21.3',
       nginxImage: 'nginx/nginx-unprivileged:1.31.9-alpine',
       trivyImage: 'aquasec/trivy:0.76.2',
